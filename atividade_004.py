@@ -1,0 +1,10 @@
+numero = input("Digite algo: ")
+
+print("O tipo primitivo de {} é {}".format(numero, type(numero)))
+print("O que foi digitado é um número(int):", numero.isnumeric())
+print("O que foidigitado é uma estring(str):", numero.isalpha())
+print("O que foi digitado é uma alfanumerico:", numero.isalnum())
+print("O que foi digitado está em letra maiusculas:", numero.isupper())
+print("O que foi digitado etsá em letras menusculas:", numero.islower())
+print("O que foi digitado tem espaço:", numero.isspace())
+print("O que foi digitado está capitilizado:", numero.istitle())
